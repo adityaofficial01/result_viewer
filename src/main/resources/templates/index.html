@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result Viewer - Smart Academic Insights</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                primary: "#4F46E5",
+                secondary: "#7C3AED",
+                dark: "#0F172A"
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- Navbar -->
+<!-- Navbar -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-indigo-600">Result Viewer</h1>
+
+        <nav class="hidden md:flex gap-8 font-medium">
+            <a href="index" class="hover:text-indigo-600">Home</a>
+            <a href="view_result" class="hover:text-indigo-600">View Result</a>
+            <a href="/admin/add_result" class="hover:text-indigo-600">Add Result</a>
+            <a href="/help" class="hover:text-indigo-600">Help</a>
+        </nav>
+
+        <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3">
+        <a href="/">Home</a>
+        <a href="/view_result">View Result</a>
+        <a href="/admin/add_result">Add Result</a>
+    </div>
+</header>
+<!-- Hero Section -->
+<section class="pt-36 pb-24 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+        <div>
+        <span class="bg-indigo-100 text-primary px-4 py-2 rounded-full text-sm font-semibold">
+          Academic Results Simplified
+        </span>
+
+            <h2 class="mt-6 text-5xl md:text-6xl font-extrabold leading-tight text-dark">
+                View Results <br />
+                <span class="text-primary">Smarter & Faster</span>
+            </h2>
+
+            <p class="mt-6 text-lg text-slate-600 leading-relaxed">
+                Result Viewer helps students and institutions instantly access, manage,
+                and analyze academic performance with a modern, reliable platform.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-4">
+                <button class="bg-primary text-white px-7 py-4 rounded-2xl shadow-xl hover:scale-105 transition">
+                    Start Free
+                </button>
+                <button class="border border-slate-300 px-7 py-4 rounded-2xl hover:bg-slate-100 transition">
+                    Learn More
+                </button>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div class="bg-white rounded-3xl shadow-2xl p-8 border border-slate-100">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="font-bold text-lg">Student Dashboard</h3>
+                    <span class="text-green-500 font-semibold">Live</span>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-slate-100 p-4 rounded-2xl">
+                        <p class="text-sm text-slate-500">Overall Score</p>
+                        <h4 class="text-3xl font-bold text-primary">92%</h4>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-indigo-50 p-4 rounded-2xl">
+                            <p class="text-sm">Math</p>
+                            <h5 class="font-bold text-xl">95</h5>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-2xl">
+                            <p class="text-sm">Science</p>
+                            <h5 class="font-bold text-xl">89</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute -bottom-6 -left-6 bg-primary text-white px-6 py-4 rounded-2xl shadow-lg">
+                Trusted by 10,000+ Students
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto text-center">
+        <h3 class="text-4xl font-bold text-dark">Why Choose Result Viewer?</h3>
+        <p class="mt-4 text-slate-600 max-w-2xl mx-auto">
+            Powerful tools designed to make academic result tracking seamless and insightful.
+        </p>
+
+        <div class="mt-16 grid md:grid-cols-3 gap-8">
+
+            <div class="bg-slate-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition">
+                <div class="text-4xl mb-4">⚡</div>
+                <h4 class="text-xl font-bold">Instant Access</h4>
+                <p class="mt-3 text-slate-600">
+                    Get your results in seconds without delays or confusion.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition">
+                <div class="text-4xl mb-4">📊</div>
+                <h4 class="text-xl font-bold">Smart Analytics</h4>
+                <p class="mt-3 text-slate-600">
+                    Visualize performance trends with intuitive dashboards.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition">
+                <div class="text-4xl mb-4">🔒</div>
+                <h4 class="text-xl font-bold">Secure Platform</h4>
+                <p class="mt-3 text-slate-600">
+                    Your academic records stay protected with top-grade security.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="py-24 px-6 bg-slate-100">
+    <div class="max-w-7xl mx-auto text-center">
+        <h3 class="text-4xl font-bold text-dark">What Users Say</h3>
+        <p class="mt-4 text-slate-600 max-w-2xl mx-auto">
+            Real feedback from students and institutions using Result Viewer.
+        </p>
+
+        <div class="mt-16 grid md:grid-cols-3 gap-8">
+
+            <div class="bg-white p-8 rounded-3xl shadow-lg">
+                <p class="text-slate-600">
+                    "Result Viewer made checking my scores effortless. The interface is clean and super fast."
+                </p>
+                <h5 class="mt-6 font-bold">Aarav Sharma</h5>
+                <span class="text-sm text-slate-500">Student</span>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-lg">
+                <p class="text-slate-600">
+                    "A reliable platform for institutions to manage and present results professionally."
+                </p>
+                <h5 class="mt-6 font-bold">Priya Mehta</h5>
+                <span class="text-sm text-slate-500">Administrator</span>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-lg">
+                <p class="text-slate-600">
+                    "The analytics section helped me understand my progress like never before."
+                </p>
+                <h5 class="mt-6 font-bold">Rahul Verma</h5>
+                <span class="text-sm text-slate-500">Student</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-10 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <h4 class="text-2xl font-bold">Result Viewer</h4>
+        <p class="text-slate-400 text-sm">
+            © 2026 Result Viewer. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>

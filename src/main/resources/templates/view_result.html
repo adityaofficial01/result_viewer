@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>View Results</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50">
+
+
+
+<section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+            <h2 class="text-3xl font-bold">Student Results</h2>
+            <input type="text" placeholder="Search by name..." class="border rounded-xl px-5 py-3 w-full md:w-80">
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+            <table class="w-full text-left">
+                <thead class="bg-indigo-600 text-white">
+                <tr>
+                    <th class="p-4">Name</th>
+                    <th class="p-4">Roll No</th>
+                    <th class="p-4">Course</th>
+                    <th class="p-4">Percentage</th>
+                    <th class="p-4">Status</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr class="border-b">
+                    <td class="p-4">Aarav Sharma</td>
+                    <td class="p-4">101</td>
+                    <td class="p-4">BCA</td>
+                    <td class="p-4">92%</td>
+                    <td class="p-4 text-green-600 font-semibold">Pass</td>
+                </tr>
+                <tr class="border-b">
+                    <td class="p-4">Priya Singh</td>
+                    <td class="p-4">102</td>
+                    <td class="p-4">MCA</td>
+                    <td class="p-4">88%</td>
+                    <td class="p-4 text-green-600 font-semibold">Pass</td>
+                </tr>
+                <tr>
+                    <td class="p-4">Rahul Verma</td>
+                    <td class="p-4">103</td>
+                    <td class="p-4">B.Tech</td>
+                    <td class="p-4">45%</td>
+                    <td class="p-4 text-red-600 font-semibold">Fail</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+</body>
+</html>
